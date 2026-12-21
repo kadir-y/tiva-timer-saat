@@ -2,6 +2,10 @@
 
 A digital clock in `HH:MM:SS` format on a 16x2 LCD, driven by the Timer0A peripheral and its interrupt on the TM4C123GH6PM.
 
+![Tiva C LaunchPad showing the digital clock on a 16x2 LCD](docs/hardware.jpg)
+
+*Running on the board: `02:00:01`, just after the `01:59:57` hour rollover test.*
+
 ## What it does
 
 - Sets the system clock to 40 MHz (PLL, 16 MHz crystal).
