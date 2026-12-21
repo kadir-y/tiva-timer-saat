@@ -71,7 +71,6 @@ void main() {
     second = 0; minute = 0; hour = 0;
 
     LCD_Init();
-    clock_start();
     clock_reset();
 
     delay_ms(6000);
